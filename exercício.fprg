@@ -4,25 +4,24 @@
         <attribute name="name" value="ex_1"/>
         <attribute name="authors" value="I1HSA"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-04-27 08:10:36 "/>
+        <attribute name="saved" value="2026-04-27 08:37:06 "/>
         <attribute name="created" value="STFIU0E7RUNGUDUxMk4xMjYyODMyOzIwMjYtMDQtMTM7IjA4OjEyOjQ5ICI7MjQxNQ=="/>
         <attribute name="edited" value="STFIU0E7RUNGUDUxMk4xMjYyODMyOzIwMjYtMDQtMjc7IjA4OjEwOjA4ICI7MTtJMUhTQTtFQ0ZQNTEyTjEyNjI4MzI7MjAyNi0wNC0xMzsiMDg6MjU6NDMgIjtleF8yLmZwcmc7NTg5NQ=="/>
-        <attribute name="edited" value="STFIU0E7RUNGUDUxMk4xMjYyODMyOzIwMjYtMDQtMjc7IjA4OjEwOjM2ICI7NDsyNTI1"/>
+        <attribute name="edited" value="STFIU0E7RUNGUDUxMk4xMjYyODMyOzIwMjYtMDQtMjc7IjA4OjM3OjAxICI7MTtJMUhTQTtFQ0ZQNTEyTjEyNjI4MzI7MjAyNi0wNC0xMzsiMDk6MjE6MzUgIjtleF8zLmZwcmc7NTg5Ng=="/>
+        <attribute name="edited" value="STFIU0E7RUNGUDUxMk4xMjYyODMyOzIwMjYtMDQtMjc7IjA4OjM3OjA2ICI7NTsyNTMy"/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
         <body>
-            <declare name="valor, desconto, cash, valortotal" type="Real" array="False" size=""/>
-            <output expression="&quot;digite um valor de uma compra: &quot;" newline="True"/>
-            <input variable="valor"/>
-            <if expression="valor &gt;= 150">
+            <declare name="alturametros" type="Real" array="False" size=""/>
+            <output expression="&quot;informe sua altura em metros: &quot;" newline="True"/>
+            <input variable="alturametros"/>
+            <if expression="alturametros &gt;= 1.40">
                 <then>
-                    <assign variable="desconto" expression="valor * 0.98"/>
-                    <output expression="&quot;o valor ap&#243;s o desconto &#233;&quot;&amp;desconto" newline="True"/>
+                    <output expression="&quot;Pode entrar no brinquedo.&quot;" newline="True"/>
                 </then>
                 <else>
-                    <assign variable="cash" expression="valor*0.02"/>
-                    <output expression="&quot;o valor total da compra &#233; &quot; &amp;valor&amp; &quot; e o cashback &#233; de &quot; &amp;cash" newline="True"/>
+                    <output expression="&quot;Altura insuficiente.&quot;" newline="True"/>
                 </else>
             </if>
         </body>
