@@ -1,13 +1,15 @@
-let alturametros;
-alturametros = Number(prompt("escreva sua altura em metros: "));
+let senha;
+senha = prompt("cadastre a sua senha : ");
+let conf;
+conf = prompt("confirme sua senha : ");
 
-if (alturametros >= 1.40) {
+if (senha == conf) {
 
-    alert("pode entrar no brinquedo. ")
+    alert("senha correta")
 
 }
-else { 
-    
-    alert(" não pode entrar.")
-    
+else {
+     
+    alert("senha incorreta")
+
 };
